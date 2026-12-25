@@ -1,9 +1,11 @@
-# PhysX 3D Physics Backend — Godot 4.8 Module
+> **Wasp-specific module:** this backend is maintained for Wasp Engine, an independent engine built on the Godot 4.8 foundation. It integrates with Godot-derived physics interfaces but is not an upstream Godot release or an NVIDIA product.
+
+# PhysX 3D Physics Backend — Wasp Engine
 
 [![PhysX SDK](https://img.shields.io/badge/PhysX-5.13-success)](https://github.com/NVIDIA-Omniverse/PhysX)
 [![Platform](https://img.shields.io/badge/platform-all-blue)](#build-notes)
-[![Godot](https://img.shields.io/badge/Godot-4.8-orange)](https://godotengine.org)
-[![License](https://img.shields.io/badge/license-MIT-green)](../../LICENSE.txt)
+[![Foundation](https://img.shields.io/badge/foundation-Godot%204.8-orange)](https://godotengine.org)
+[![License](https://img.shields.io/badge/license-hybrid-blue)](../../WASP_ENGINE.md#licensing-and-code-provenance)
 
 > **3D physics for Godot on NVIDIA PhysX 5.13 (CPU). GPU dynamics, WebAssembly and articulations are not available yet; see [Limitations](#limitations).**
 
@@ -268,4 +270,4 @@ These are the gaps in this build. Each one is either a missing build or a missin
 
 ## License
 
-MIT for Godot integration (`LICENSE.txt`). PhysX SDK vendored under **NVIDIA PhysX 5.13 EULA** (`thirdparty/physx/README.md`); static linking permitted for Godot distribution.
+This directory combines Wasp integration code with a vendored third-party SDK. Each file remains subject to its applicable license and notices: Godot-derived material retains upstream terms; Wasp-controlled original work follows AGPL-3.0-or-later and applicable additional terms; the vendored PhysX SDK remains under its own NVIDIA terms (`thirdparty/physx/README.md`). See [`WASP_ENGINE.md`](../../WASP_ENGINE.md#licensing-and-code-provenance).

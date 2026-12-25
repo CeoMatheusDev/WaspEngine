@@ -1,5 +1,7 @@
 # PhysX 3D backend — audit report, Wave 1 (stability)
 
+> **Project context:** this audit evaluates the Wasp Engine implementation, an independent downstream project based on Godot Engine 4.8. Findings apply to the stated Wasp fork/module snapshot; they should not be interpreted as findings about upstream Godot unless independently reproduced there. See [WASP_ENGINE.md](../../WASP_ENGINE.md).
+
 Scope: `modules/physx/` (≈8.4k lines of module code + 815-line `SCsub`) and the vendored PhysX SDK 5.13
 snapshot in `thirdparty/physx/physx/`, as wired into this fork. Wave 1 covers memory ownership,
 lifecycle/teardown, concurrency and build integrity. Completeness (Wave 2) and performance (Wave 3)

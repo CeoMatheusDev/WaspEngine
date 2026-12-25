@@ -6,11 +6,11 @@
   </a>
 </p>
 
-## 2D and 3D cross-platform game engine, based on Godot Engine 4.8
+## An independent engine built on the Godot Engine 4.8 foundation
 
-**Wasp Engine is a free and open source, cross-platform game engine to create
-2D and 3D games from a unified interface, forked from
-[Godot Engine](https://godotengine.org) 4.8-stable.** This branch (`PhysX`)
+> **Independent project, Godot 4.8 foundation.** Wasp Engine has its own identity, maintainership, engineering decisions and roadmap. Its technical foundation is the Godot Engine 4.8 codebase: Wasp builds on that core rather than claiming authorship of the inherited technology. Wasp is not an official Godot product and is not affiliated with the Godot organization. See [WASP_ENGINE.md](WASP_ENGINE.md) for provenance and licensing boundaries.
+
+**Wasp Engine is an independent, free and open-source, cross-platform game engine for creating 2D and 3D games.** It is a downstream project built on [Godot Engine](https://godotengine.org) 4.8-stable, whose core architecture and compatibility surface form the foundation of Wasp. This branch (`PhysX`)
 additionally ships the experimental PhysX 3D physics backend and the CppScript
 module in place of the upstream defaults.
 
@@ -52,7 +52,7 @@ docs.godotengine.org, or editor theme preset names such as "Godot 2") also
 keep saying Godot: those are historical references, and several of them are
 stored in user settings where renaming would silently discard them.
 
-## Free, open source and community-driven
+## Project identity and licensing
 
 Wasp Engine uses a **hybrid licensing model** that distinguishes the upstream Godot code from original Wasp Engine work.
 
@@ -72,7 +72,7 @@ Wasp Engine uses a **hybrid licensing model** that distinguishes the upstream Go
 
 The game exception is a permission for covered Wasp Engine code; it is not a relicensing of Godot or third-party code. Review the applicable file notices and license documents before redistributing a modified engine or a game.
 
-Wasp Engine is a fork: before being open sourced in
+Wasp Engine inherits a substantial body of upstream technology: before Godot was open sourced in
 [February 2014](https://github.com/godotengine/godot/commit/0b806ee0fc9097fa7bda7ac0109191c9c5e0a1ac), Godot had been developed by [Juan Linietsky](https://github.com/reduz) and [Ariel Manzur](https://github.com/punto-) for several years as an in-house engine. Their work, and that of the Godot contributors credited in [AUTHORS.md](AUTHORS.md), is part of the upstream foundation.
 
 ## Getting the engine
@@ -105,8 +105,8 @@ applies directly. The official Godot documentation is hosted on
 [Read the Docs](https://docs.godotengine.org) and maintained by the Godot
 community in its own [GitHub repository](https://github.com/godotengine/godot-docs).
 
-The [class reference](https://docs.godotengine.org/en/latest/classes/)
-is also accessible from the Wasp editor.
+The [Godot 4.8 class reference](https://docs.godotengine.org/en/latest/classes/)
+is also accessible from the Wasp editor. It documents the inherited API foundation; Wasp-specific additions and divergences are documented by this project.
 
 Upstream demos live in their own [GitHub repository](https://github.com/godotengine/godot-demo-projects),
 and third-party content is available on the [Asset Store](https://store.godotengine.org/).

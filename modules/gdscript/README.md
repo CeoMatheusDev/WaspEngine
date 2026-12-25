@@ -1,3 +1,5 @@
+> **Wasp Engine identity:** Wasp is an independent downstream engine project built on the Godot Engine 4.8 codebase. It retains Godot's proven core architecture and compatibility surface while developing its own product identity, integrations, defaults, modules and roadmap. Wasp is not an official Godot release or maintained by the Godot organization. See [../../WASP_ENGINE.md](WASP_ENGINE.md) for project scope and provenance.
+
 # Basic GDScript module architecture
 
 This provides some basic information in how GDScript is implemented and integrates with the rest of the engine. You can learn more about GDScript in the [documentation](https://docs.godotengine.org/en/latest/tutorials/scripting/gdscript/index.html). It describes the syntax and user facing systems and concepts, and can be used as a reference for what user expectations are.
