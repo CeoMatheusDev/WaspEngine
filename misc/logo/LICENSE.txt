@@ -1,0 +1,7 @@
+Wasp Engine Logo
+Copyright (c) CeoMatheusDev
+
+The sword-wasp artwork in this directory (and the editor/splash artwork
+derived from it) is the official Wasp Engine logo, supplied by the
+project owner for use in this repository and in applications built
+with Wasp Engine.

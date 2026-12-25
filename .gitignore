@@ -1,0 +1,29 @@
+# Build output and generated caches
+/bin/
+/build/
+/dist/
+/target/
+/out/
+/coverage/
+
+# SCons
+.sconsign.dblite
+.sconsign.*
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
