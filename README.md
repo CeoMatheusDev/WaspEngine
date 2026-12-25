@@ -54,18 +54,26 @@ stored in user settings where renaming would silently discard them.
 
 ## Free, open source and community-driven
 
-Like upstream Godot, Wasp Engine is completely free and open source under
-the very permissive [MIT license](https://godotengine.org/license).
-No strings attached, no royalties, nothing. The users' games are theirs,
-down to the last line of engine code.
+Wasp Engine uses a **hybrid licensing model** that distinguishes the upstream Godot code from original Wasp Engine work.
+
+| Layer | License | File |
+|---|---|---|
+| Original Godot Engine code | MIT | `LICENSE.txt` |
+| Original Wasp Engine code and modifications controlled by Wasp contributors | AGPL-3.0-or-later | `LICENSE-AGPL.txt` |
+| Game distribution exception for covered Wasp code | Additional permission under AGPL Section 7 | `LICENSE-ADDITIONAL-TERMS.md` |
+| Third-party components | Their respective licenses | `COPYRIGHT.txt` and component license files |
+
+### Practical summary
+
+- **Godot code:** remains under its original MIT license. Preserve upstream copyright notices, `AUTHORS.md`, and `COPYRIGHT.txt`.
+- **Wasp Engine original code:** code whose copyright is controlled by the Wasp Engine contributors and expressly covered by the AGPL terms is licensed under AGPL-3.0-or-later.
+- **Games:** the additional permission allows qualifying games to be distributed under other terms, including commercial and proprietary terms, provided the conditions and attribution in `LICENSE-ADDITIONAL-TERMS.md` are met.
+- **Third-party code:** remains under the license applicable to that component. The hybrid model does not override third-party licenses.
+
+The game exception is a permission for covered Wasp Engine code; it is not a relicensing of Godot or third-party code. Review the applicable file notices and license documents before redistributing a modified engine or a game.
 
 Wasp Engine is a fork: before being open sourced in
-[February 2014](https://github.com/godotengine/godot/commit/0b806ee0fc9097fa7bda7ac0109191c9c5e0a1ac),
-Godot had been developed by [Juan Linietsky](https://github.com/reduz) and
-[Ariel Manzur](https://github.com/punto-) for several years as an in-house
-engine, used to publish several work-for-hire titles. Their work, and that
-of the Godot contributors credited in [AUTHORS.md](AUTHORS.md), is what this
-engine is built on.
+[February 2014](https://github.com/godotengine/godot/commit/0b806ee0fc9097fa7bda7ac0109191c9c5e0a1ac), Godot had been developed by [Juan Linietsky](https://github.com/reduz) and [Ariel Manzur](https://github.com/punto-) for several years as an in-house engine. Their work, and that of the Godot contributors credited in [AUTHORS.md](AUTHORS.md), is part of the upstream foundation.
 
 ## Getting the engine
 
