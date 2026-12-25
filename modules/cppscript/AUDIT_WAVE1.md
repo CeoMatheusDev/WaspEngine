@@ -1,3 +1,5 @@
+> **Wasp Engine context:** this source directory is part of Wasp Engine, an independent project built on the Godot Engine 4.8 foundation. The implementation described here may retain upstream Godot architecture and terminology for compatibility; that does not make Wasp an official Godot release. See [project provenance](../../WASP_ENGINE.md).
+
 # CppScript module — audit report, Wave 1 (stability)
 
 Scope: `modules/cppscript/` (≈6.5k lines including the public SDK header `include/cppscript/cppscript.hpp`

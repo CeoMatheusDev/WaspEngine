@@ -1,3 +1,5 @@
+> **This repository is Wasp Engine, an independent project based on Godot 4.8.** The guidance below is inherited from Godot's contribution workflow where useful; it does not make this an official Godot repository. File Wasp-specific bugs and proposals here. Report issues reproducible only in upstream Godot to the [Godot project](https://github.com/godotengine/godot). Read [WASP_ENGINE.md](WASP_ENGINE.md) for project scope and provenance.
+
 # Contributors guidelines
 
 This document summarizes the most important points for people interested in

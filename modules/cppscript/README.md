@@ -1,8 +1,10 @@
-# CppScript — Native C++ Scripting for Godot 4.8
+> **Wasp-specific module:** CppScript is maintained as part of the independent Wasp Engine project and integrates with its Godot 4.8-derived core. It is not an upstream Godot module.
+
+# CppScript — Native C++ Scripting for Wasp Engine
 
 [![Build](https://img.shields.io/badge/build-passing-brightgreen)](#testing)
 [![Platform](https://img.shields.io/badge/platform-all-blue)](#requirements)
-[![License](https://img.shields.io/badge/license-MIT-green)](../../LICENSE.txt)
+[![License](https://img.shields.io/badge/license-hybrid-blue)](../../WASP_ENGINE.md#licensing-and-code-provenance)
 [![Version](https://img.shields.io/badge/version-4.8-orange)](#overview)
 [![Language](https://img.shields.io/badge/C%2B%2B-17-blue)](#overview)
 
@@ -309,4 +311,4 @@ These limits are part of the design or depend on tools that are not in this repo
 
 ## License
 
-MIT — see `LICENSE.txt`. PhysX SDK under NVIDIA EULA (`thirdparty/physx`).
+This module follows the repository's file-level hybrid licensing model. Godot-derived material retains upstream MIT terms; Wasp-controlled original work expressly covered by the Wasp terms follows AGPL-3.0-or-later and applicable additional terms; third-party components retain their own licenses. See [`WASP_ENGINE.md`](../../WASP_ENGINE.md#licensing-and-code-provenance), [`LICENSE-AGPL.txt`](../../LICENSE-AGPL.txt), and [`LICENSE-ADDITIONAL-TERMS.md`](../../LICENSE-ADDITIONAL-TERMS.md). Do not infer that every file in this module has one license.
